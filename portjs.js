@@ -85,7 +85,7 @@
         const type = document.getElementById("postType").value;
 
         if (text === "" && currentAttachments.length === 0) {
-            alert("Input some File!");
+            alert("Missing File!");
             return;
         }
 
