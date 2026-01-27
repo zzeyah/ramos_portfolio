@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="port_css.css">
+    <title>Document</title>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="#">RAMOS</a>
+        </div>
+
+        <div class="navop"> 
+        <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="index.html#about">ABOUT ME</a></li>
+            <li><a href="#portfolio">PORTFOLIO</a></li>
+        </ul>
+        </div>
+    </nav>
+
+    <section class="post-section">
+        <div class="container">
+            <div class="left-panel">
+            <div class="post-card">
+                <div class="post-type">
+                <label for="postType">Type:</label>
+                <select id="postType">
+                    <option value="assignment">Assignment</option>
+                    <option value="activity">Activity</option>
+                    <option value="quiz">Quiz</option>
+                    <option value="project">Project</option>
+                    <option value="exam">Exam</option>
+                </select>
+                </div>
+
+        <textarea id="postText" placeholder="Add Description"></textarea>
+
+        <div class="attachments" id="attachments"></div>
+
+        <div class="post-actions">
+          <label class="attach-btn">Add file
+            <input type="file" id="fileInput" multiple hidden>
+          </label>
+
+          <button class="attach-btn" onclick="addLink()">Add Link</button>
+          <button class="post-btn" onclick="submitPost()">Post</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="right-panel">
+        <div class="filter">
+        <label for="filterType">Filter:</label>
+        <select id="filterType" onchange="applyFilter()">
+            <option value="all">All</option>
+            <option value="assignment">Assignment</option>
+            <option value="activity">Activity</option>
+            <option value="quiz">Quiz</option>
+            <option value="project">Project</option>
+            <option value="exam">Exam</option>
+        </select>
+        </div>
+      <div class="feed-wrapper">
+        <div id="postFeed"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="portjs.js"></script>
+</body>
+</html>
